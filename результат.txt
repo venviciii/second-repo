@@ -1,0 +1,15 @@
+venviciiii@MacBook-Air-Agnia второй-репозиторий % git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+venviciiii@MacBook-Air-Agnia второй-репозиторий % git log --oneline
+c6ec214 (HEAD -> main, origin/main) Первый коммит во втором репозитории
+venviciiii@MacBook-Air-Agnia второй-репозиторий % git remote -v
+origin	https://github.com/venviciii/second-repo.git (fetch)
+origin	https://github.com/venviciii/second-repo.git (push)
+venviciiii@MacBook-Air-Agnia второй-репозиторий % ls
+README.md
+venviciiii@MacBook-Air-Agnia второй-репозиторий % 
+
+
